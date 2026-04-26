@@ -1,0 +1,13 @@
+{
+  "name": "si-project-management",
+  "private": true,
+  "description": "Fermez les anciens terminaux (ports 3000 et 5173). Puis : npm install && npm run dev",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm run start:local --prefix backend\" \"npm run dev --prefix web\"",
+    "dev:api": "npm run start:local --prefix backend",
+    "dev:web": "npm run dev --prefix web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

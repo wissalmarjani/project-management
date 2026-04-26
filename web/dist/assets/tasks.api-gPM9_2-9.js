@@ -1,0 +1,1 @@
+import{d as s}from"./index-B-VPbwlB.js";async function r(a){const{data:t}=await s.get("/tasks",{params:a?{projectId:a}:{}});return t}async function e(a){const{data:t}=await s.post("/tasks",a);return t}async function i(a,t){const{data:n}=await s.patch(`/tasks/${a}`,t);return n}export{e as c,r as f,i as u};

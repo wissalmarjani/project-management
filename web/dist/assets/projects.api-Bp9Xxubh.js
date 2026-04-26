@@ -1,0 +1,1 @@
+import{d as a}from"./index-B-VPbwlB.js";async function n(){const{data:t}=await a.get("/projects");return t}async function o(t){const{data:e}=await a.get(`/projects/${t}`);return e}export{o as a,n as f};

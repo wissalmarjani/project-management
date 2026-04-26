@@ -1,0 +1,1 @@
+import{j as e}from"./index-B-VPbwlB.js";function r({title:s,subtitle:t}){return e.jsxs("div",{className:"mb-6",children:[e.jsx("h1",{className:"text-2xl font-semibold",children:s}),e.jsx("p",{className:"mt-1 text-sm text-muted-foreground",children:t})]})}export{r as P};

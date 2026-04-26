@@ -1,0 +1,17 @@
+[
+  {
+    "email": "admin@agri-maroc.ma",
+    "password": "Admin123!",
+    "role": "admin"
+  },
+  {
+    "email": "manager.rabat@agri-maroc.ma",
+    "password": "Manager123!",
+    "role": "manager"
+  },
+  {
+    "email": "ingenieur.fes@agri-maroc.ma",
+    "password": "Engine123!",
+    "role": "engineer"
+  }
+]
